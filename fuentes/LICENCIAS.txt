@@ -1,0 +1,10 @@
+Tipografías incluidas en esta app. Las dos se distribuyen con la licencia SIL Open Font License 1.1,
+que permite usarlas, incluirlas y redistribuirlas: https://openfontlicense.org
+
+inter-latin.woff2
+  Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+libre-caslon-text-400.woff2
+  Copyright 2012 The Libre Caslon Text Project Authors (https://github.com/impallari/Libre-Caslon-Text)
+
+Son los archivos que entrega Google Fonts para el alfabeto latino, sin cambios.
